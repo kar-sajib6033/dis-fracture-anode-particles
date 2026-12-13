@@ -1,0 +1,17 @@
+{
+ "T1_uniform_max_abs_stress_Pa": 1.2089283420489386e-05,
+ "T1_sr": 2.4178566840978772e-05,
+ "T2_linear_rel_err_sr": 0.0008354218749990216,
+ "T2_linear_rel_err_st": 0.0004182350611679164,
+ "T2_traction_free": 0.0,
+ "T3_equilibrium_resid_rel": 0.0004904233817242488,
+ "T3_traction_free": 0.0,
+ "T3_yield_in_shell_max_dev_Pa": 0.0,
+ "T3_sr_continuity_jump_rel": 0.02772886948137156,
+ "T4_Rstar_formula_nm": 693.208196578033,
+ "T4_numerical_nm": 693.2081780536422,
+ "T5_conservation": 1.858688963035607e-13,
+ "T6_bound_inactive_diff": 0.0,
+ "T7_max_c_over_cmax_bounded_5C": 1.0,
+ "T7_min_c_over_cmax_bounded_5C_delith": 0.0
+}
